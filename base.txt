@@ -1,0 +1,336 @@
+
+Gurobi 13.0.0 (win64) logging started Tue Jul  7 16:10:57 2026
+
+Set parameter LogFile to value "C:\Users\tai-yu\Desktop\Work\GitDoc\MCT_carshare_tm_v0.0\results\illustrative/base.txt"
+Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
+
+CPU model: 11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz, instruction set [SSE2|AVX|AVX2|AVX512]
+Thread count: 8 physical cores, 16 logical processors, using up to 16 threads
+
+Non-default parameters:
+TimeLimit  3600
+Seed  1234
+Threads  16
+
+Optimize a model with 12999 rows, 21382 columns and 58720 nonzeros (Min)
+Model fingerprint: 0xa46c446a
+Model has 2654 linear objective coefficients
+Variable types: 2626 continuous, 18756 integer (17144 binary)
+Coefficient statistics:
+  Matrix range     [8e-01, 1e+04]
+  Objective range  [1e+00, 6e+02]
+  Bounds range     [0e+00, 0e+00]
+  RHS range        [1e+00, 1e+04]
+Presolve removed 2416 rows and 14448 columns
+Presolve time: 0.15s
+Presolved: 10583 rows, 6934 columns, 44422 nonzeros
+Variable types: 948 continuous, 5986 integer (5641 binary)
+
+Root relaxation: objective 6.693000e+02, 3056 iterations, 0.12 seconds (0.20 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0  669.30000    0   43          -  669.30000      -     -    0s
+H    0     0                    2465.4500000  669.30000  72.9%     -    0s
+H    0     0                    2414.1500000  669.30000  72.3%     -    0s
+H    0     0                    2158.6000000  669.30000  69.0%     -    0s
+H    0     0                    2100.0000000  669.30000  68.1%     -    0s
+H    0     0                    1355.4500000  669.30000  50.6%     -    0s
+     0     0  677.37222    0  188 1355.45000  677.37222  50.0%     -    0s
+H    0     0                     973.3000000  677.74722  30.4%     -    0s
+H    0     0                     965.4500000  677.74722  29.8%     -    0s
+H    0     0                     733.5500000  677.74722  7.61%     -    0s
+     0     0  677.74722    0  188  733.55000  677.74722  7.61%     -    0s
+H    0     0                     703.6000000  677.74722  3.67%     -    0s
+     0     0  685.55000    0  152  703.60000  685.55000  2.57%     -    0s
+     0     0  685.55000    0   49  703.60000  685.55000  2.57%     -    0s
+     0     0  685.55000    0  129  703.60000  685.55000  2.57%     -    0s
+     0     0  686.48235    0  184  703.60000  686.48235  2.43%     -    1s
+     0     0  686.56522    0  175  703.60000  686.56522  2.42%     -    1s
+     0     0  686.56522    0  177  703.60000  686.56522  2.42%     -    1s
+     0     0  688.60741    0  102  703.60000  688.60741  2.13%     -    1s
+     0     0  690.25000    0  102  703.60000  690.25000  1.90%     -    1s
+     0     0  690.25000    0  102  703.60000  690.25000  1.90%     -    1s
+     0     0  692.20060    0  103  703.60000  692.20060  1.62%     -    1s
+H    0     0                     702.2000000  692.20060  1.42%     -    1s
+     0     0  692.50000    0   79  702.20000  692.50000  1.38%     -    1s
+     0     0  692.50000    0   81  702.20000  692.50000  1.38%     -    1s
+     0     0  693.60070    0   58  702.20000  693.60070  1.22%     -    1s
+     0     0  693.60070    0   96  702.20000  693.60070  1.22%     -    1s
+     0     0  693.60070    0   65  702.20000  693.60070  1.22%     -    1s
+     0     0  698.60000    0   60  702.20000  698.60000  0.51%     -    1s
+     0     0  698.60000    0   58  702.20000  698.60000  0.51%     -    1s
+H    0     0                     701.4000000  698.60000  0.40%     -    1s
+     0     0  698.60000    0   41  701.40000  698.60000  0.40%     -    1s
+     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
+     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
+     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
+     0     0  699.30105    0   65  701.40000  699.30105  0.30%     -    1s
+     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
+     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
+     0     0  699.30105    0   64  701.40000  699.30105  0.30%     -    1s
+     0     0  699.30105    0   64  701.40000  699.30105  0.30%     -    1s
+     0     0  699.30105    0   64  701.40000  699.30105  0.30%     -    1s
+     0     0  699.30105    0   64  701.40000  699.30105  0.30%     -    1s
+     0     0  700.35000    0   55  701.40000  700.35000  0.15%     -    1s
+     0     0     cutoff    0       701.40000  701.40000  0.00%     -    1s
+
+Explored 1 nodes (7898 simplex iterations) in 1.72 seconds (1.52 work units)
+Thread count was 16 (of 16 available processors)
+
+Solution count 10: 701.4 701.4 702.2 ... 1355.45
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 7.014000000000e+02, best bound 7.014000000000e+02, gap 0.0000%
+
+User-callback calls 428, time in user-callback 0.00 sec
+Instance = base
+
+==============================
+Input parameters
+==============================
+Number of EVs (B):              8
+Number of trucks (K):           2
+
+Objective weights:
+  theta0 = 1.0
+  theta1 = 1.0
+  theta2 = 1.0
+  theta3 = 1.0
+  theta4 = 1.0
+
+Truck parameters:
+  truck_power_kw      = 320.0
+  truck_battery_kwh   = 500.0
+  truck_num_chargers  = 2
+
+Sets:
+  N = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  H = [1, 2, 3, 4]
+  Fixed zones = [1, 10]
+  Candidate MCT zones (P) = [2, 3, 4, 5, 6, 7, 8, 9]
+  Trucks (K) = [1, 2]
+
+Initial idle EV distribution:
+  Zone  Charge  Number of EVs
+  ---------------------------
+  1    2       1.0
+  2    1       1.0
+  3    1       1.0
+  4    1       1.0
+  6    2       1.0
+  7    1       1.0
+  8    3       1.0
+  9    2       1.0
+
+Initial truck positions:
+  Truck 1: zone=2
+  Truck 2: zone=3
+
+Truck charging ports:
+  Truck 1: 2.0
+  Truck 2: 2.0
+
+Dmax = 320.0
+
+Initial truck battery (E0):
+  Truck 1: 500.0 kWh
+  Truck 2: 500.0 kWh
+
+Energy consumption e[g,h]:
+  (1,2) => 10.0
+  (1,3) => 20.0
+  (1,4) => 30.0
+  (2,3) => 10.0
+  (2,4) => 20.0
+  (3,4) => 10.0
+
+Fixed charging station ports:
+  Zone 1: 2.0
+  Zone 10: 2.0
+
+Fixed station expected waiting time:
+  Zone 1: 1->2 = 10.0
+  Zone 1: 1->3 = 10.0
+  Zone 1: 1->4 = 10.0
+  Zone 1: 2->3 = 10.0
+  Zone 1: 2->4 = 10.0
+  Zone 1: 3->4 = 10.0
+  Zone 10: 1->2 = 10.0
+  Zone 10: 1->3 = 10.0
+  Zone 10: 1->4 = 10.0
+  Zone 10: 2->3 = 10.0
+  Zone 10: 2->4 = 10.0
+  Zone 10: 3->4 = 10.0
+--------------------
+Zone-to-zone travel time matrix (t_zone):
+           1     2     3     4     5     6     7     8     9    10
+   1     0.0   5.0  10.0  15.0  20.0  25.0  30.0  35.0  40.0  45.0
+   2     5.0   0.0   5.0  10.0  15.0  20.0  25.0  30.0  35.0  40.0
+   3    10.0   5.0   0.0   5.0  10.0  15.0  20.0  25.0  30.0  35.0
+   4    15.0  10.0   5.0   0.0   5.0  10.0  15.0  20.0  25.0  30.0
+   5    20.0  15.0  10.0   5.0   0.0   5.0  10.0  15.0  20.0  25.0
+   6    25.0  20.0  15.0  10.0   5.0   0.0   5.0  10.0  15.0  20.0
+   7    30.0  25.0  20.0  15.0  10.0   5.0   0.0   5.0  10.0  15.0
+   8    35.0  30.0  25.0  20.0  15.0  10.0   5.0   0.0   5.0  10.0
+   9    40.0  35.0  30.0  25.0  20.0  15.0  10.0   5.0   0.0   5.0
+  10    45.0  40.0  35.0  30.0  25.0  20.0  15.0  10.0   5.0   0.0
+
+--------------------
+Charging time matrix (t_charge):
+ From  To   Time
+--------------------
+    1    2    15.0
+    1    3    30.0
+    1    4    45.0
+    2    3    15.0
+    2    4    30.0
+    3    4    15.0
+
+--------------------
+Arrival rates λ[i,h]:
+             h=1       h=2       h=3       h=4
+i= 1       1.57      6.86      9.86      3.43
+i= 2       2.86      5.57      8.00      5.29
+i= 3       1.29      8.71     12.00      5.86
+i= 4       2.43      7.71     13.14      2.57
+i= 5       1.14     10.00     14.43      7.14
+i= 6       2.00     11.85      8.86      3.86
+i= 7       3.71      6.25     15.71      4.71
+i= 8       1.71      8.43     11.14      6.57
+i= 9       3.29      9.57     12.71      7.71
+i=10       0.85     10.71     13.85      3.00
+
+--------------------
+Service rates μ[j,h]:
+             h=1       h=2       h=3       h=4
+j= 1      13.80     36.80    156.40    161.00
+j= 2      13.80     36.80    156.40    161.00
+j= 3      13.80     36.80    156.40    161.00
+j= 4      13.80     36.80    156.40    161.00
+j= 5      13.80     36.80    156.40    161.00
+j= 6      13.80     36.80    156.40    161.00
+j= 7      13.80     36.80    156.40    161.00
+j= 8      13.80     36.80    156.40    161.00
+j= 9      13.80     36.80    156.40    161.00
+j=10      13.80     36.80    156.40    161.00
+
+--------------------
+Utilization threshold coefficients ρ[j,h,m]:
+Zone= 1  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 1  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 1  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 1  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 2  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 2  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 2  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 2  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 3  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 3  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 3  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 3  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 4  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 4  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 4  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 4  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 5  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 5  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 5  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 5  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 6  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 6  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 6  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 6  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 7  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 7  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 7  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 7  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 8  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 8  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 8  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 8  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 9  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 9  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 9  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone= 9  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone=10  Charge=1 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone=10  Charge=2 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone=10  Charge=3 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+Zone=10  Charge=4 : 0.2236 0.6416 1.1576 1.7345 2.3539 3.0053 3.6816 4.3783
+
+Queueing constraint active: true
+Instance seed: 14
+Solver seed: 1234
+Solver threads: 16
+Initial time limit (s): 3600.0
+Extend if gap above: 0.1
+Target MIP gap: 0.0001
+Termination: OPTIMAL
+Number of decision variables: 21382
+Number of constraints: 12999
+CPU time (s): 1.7210001945495605
+Relative gap: 0.0
+Feasible solution found: yes
+Objective: 701.4
+
+--- Objective breakdown ---
+Customer access time (Σ λ τ X):                386.4
+EV routing + charging time (Σ t_arc W):        280.0   | weighted (θ1*): 280.0
+MCT routing time (Σ t_truck0 Z):               10.0   | weighted (θ2*): 10.0
+EV waiting time for MCT (Σ R):                 5.0   | weighted (θ3*): 5.0
+Fixed waiting term (Σ fixed wait):             20.0   | weighted (θ4*): 20.0
+Customer access weighted (theta0 * term):      386.4
+--------------------------------
+Sum of weighted components:                    701.4
+Objective from solver:                         701.4
+
+==============================
+INTERPRETATION NOTE
+==============================
+EV-index m is a service-position index (not a physical EV).
+Y[j,h,m]=1 means EV-index m is activated at node–charge state NC(j,h).
+
+Truck movements:
+  Truck k=1 starts at zone 2 and is placed at zone 2 (travel time t_truck = 0.0).
+  Truck k=2 starts at zone 3 and is placed at zone 5 (travel time t_truck = 10.0).
+
+Initial EV positions (from y[j,h]):
+----------------------------------------------
+  state              | EV count y[j,h]
+----------------------------------------------
+ NC(j=1,h=2)        |         1.000
+ NC(j=2,h=1)        |         1.000
+ NC(j=3,h=1)        |         1.000
+ NC(j=4,h=1)        |         1.000
+ NC(j=6,h=2)        |         1.000
+ NC(j=7,h=1)        |         1.000
+ NC(j=8,h=3)        |         1.000
+ NC(j=9,h=2)        |         1.000
+------------------------------------------------
+
+EV-by-EV reconstructed movement and charging (from W and charging assignment vars):
+NOTE: W is aggregate flow, so decomposition is not unique.
+----------------------------------------------------------------------------------------------------------------------------
+  EV  | start state         | final state         | EV wait | charging events (zone, state change, truck, EV arr, truck arr, wait)
+----------------------------------------------------------------------------------------------------------------------------
+    1 | NC(j=1,h=2)         | NC(j=4,h=3)         |     0.0 | j=1 NC(1,2)->NC(1,3) by FIXED station (exp_wait=10.0)
+    2 | NC(j=2,h=1)         | NC(j=3,h=4)         |     0.0 | j=2 NC(2,1)->NC(2,4) by k=1 (ev_arr=0.0, truck_arr=0.0, wait=0.0)
+    3 | NC(j=3,h=1)         | NC(j=2,h=4)         |     0.0 | j=2 NC(2,1)->NC(2,4) by k=1 (ev_arr=5.0, truck_arr=0.0, wait=0.0)
+    4 | NC(j=4,h=1)         | NC(j=9,h=4)         |     5.0 | j=5 NC(5,1)->NC(5,4) by k=2 (ev_arr=5.0, truck_arr=10.0, wait=5.0)
+    5 | NC(j=6,h=2)         | NC(j=6,h=2)         |     0.0 | no charging
+    6 | NC(j=7,h=1)         | NC(j=5,h=4)         |     0.0 | j=5 NC(5,1)->NC(5,4) by k=2 (ev_arr=10.0, truck_arr=10.0, wait=0.0)
+    7 | NC(j=8,h=3)         | NC(j=7,h=3)         |     0.0 | no charging
+    8 | NC(j=9,h=2)         | NC(j=10,h=3)        |     0.0 | j=10 NC(10,2)->NC(10,3) by FIXED station (exp_wait=10.0)
+----------------------------------------------------------------------------------------------------------------------------
+Total EV waiting time (sum over EVs/events): 5.0
+Model waiting term (sum R):                  5.0
+
+Charging events (directly from Q[j,g,h,k]):
+--------------------------------------------------------------------------------------------------
+  j   | Truck k   start->j    t_truck | charge g->h | Q[j,g,h,k]
+--------------------------------------------------------------------------------------------------
+    2 |       1     2->2          0.0 |     1->4     |      2.000
+    5 |       2     3->5         10.0 |     1->4     |      2.000
+--------------------------------------------------------------------------------------------------
+Consistency check passed: every positive charging flow Q occurs where Z[j,k]=1.
