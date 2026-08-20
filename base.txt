@@ -1,5 +1,5 @@
 
-Gurobi 13.0.0 (win64) logging started Tue Jul  7 16:10:57 2026
+Gurobi 13.0.0 (win64) logging started Thu Aug 20 10:20:37 2026
 
 Set parameter LogFile to value "C:\Users\tai-yu\Desktop\Work\GitDoc\MCT_carshare_tm_v0.0\results\illustrative/base.txt"
 Gurobi Optimizer version 13.0.0 build v13.0.0rc1 (win64 - Windows 11+.0 (26200.2))
@@ -12,79 +12,49 @@ TimeLimit  3600
 Seed  1234
 Threads  16
 
-Optimize a model with 12999 rows, 21382 columns and 58720 nonzeros (Min)
-Model fingerprint: 0xa46c446a
+Optimize a model with 6271 rows, 21062 columns and 37784 nonzeros (Min)
+Model fingerprint: 0x3a4befe1
 Model has 2654 linear objective coefficients
-Variable types: 2626 continuous, 18756 integer (17144 binary)
+Variable types: 2306 continuous, 18756 integer (17144 binary)
 Coefficient statistics:
   Matrix range     [8e-01, 1e+04]
   Objective range  [1e+00, 6e+02]
   Bounds range     [0e+00, 0e+00]
   RHS range        [1e+00, 1e+04]
-Presolve removed 2416 rows and 14448 columns
-Presolve time: 0.15s
-Presolved: 10583 rows, 6934 columns, 44422 nonzeros
-Variable types: 948 continuous, 5986 integer (5641 binary)
+Presolve removed 2791 rows and 14897 columns
+Presolve time: 0.07s
+Presolved: 3480 rows, 6165 columns, 21929 nonzeros
+Variable types: 0 continuous, 6165 integer (5804 binary)
 
-Root relaxation: objective 6.693000e+02, 3056 iterations, 0.12 seconds (0.20 work units)
+Root relaxation: objective 6.339222e+02, 3120 iterations, 0.17 seconds (0.18 work units)
 
     Nodes    |    Current Node    |     Objective Bounds      |     Work
  Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
 
-     0     0  669.30000    0   43          -  669.30000      -     -    0s
-H    0     0                    2465.4500000  669.30000  72.9%     -    0s
-H    0     0                    2414.1500000  669.30000  72.3%     -    0s
-H    0     0                    2158.6000000  669.30000  69.0%     -    0s
-H    0     0                    2100.0000000  669.30000  68.1%     -    0s
-H    0     0                    1355.4500000  669.30000  50.6%     -    0s
-     0     0  677.37222    0  188 1355.45000  677.37222  50.0%     -    0s
-H    0     0                     973.3000000  677.74722  30.4%     -    0s
-H    0     0                     965.4500000  677.74722  29.8%     -    0s
-H    0     0                     733.5500000  677.74722  7.61%     -    0s
-     0     0  677.74722    0  188  733.55000  677.74722  7.61%     -    0s
-H    0     0                     703.6000000  677.74722  3.67%     -    0s
-     0     0  685.55000    0  152  703.60000  685.55000  2.57%     -    0s
-     0     0  685.55000    0   49  703.60000  685.55000  2.57%     -    0s
-     0     0  685.55000    0  129  703.60000  685.55000  2.57%     -    0s
-     0     0  686.48235    0  184  703.60000  686.48235  2.43%     -    1s
-     0     0  686.56522    0  175  703.60000  686.56522  2.42%     -    1s
-     0     0  686.56522    0  177  703.60000  686.56522  2.42%     -    1s
-     0     0  688.60741    0  102  703.60000  688.60741  2.13%     -    1s
-     0     0  690.25000    0  102  703.60000  690.25000  1.90%     -    1s
-     0     0  690.25000    0  102  703.60000  690.25000  1.90%     -    1s
-     0     0  692.20060    0  103  703.60000  692.20060  1.62%     -    1s
-H    0     0                     702.2000000  692.20060  1.42%     -    1s
-     0     0  692.50000    0   79  702.20000  692.50000  1.38%     -    1s
-     0     0  692.50000    0   81  702.20000  692.50000  1.38%     -    1s
-     0     0  693.60070    0   58  702.20000  693.60070  1.22%     -    1s
-     0     0  693.60070    0   96  702.20000  693.60070  1.22%     -    1s
-     0     0  693.60070    0   65  702.20000  693.60070  1.22%     -    1s
-     0     0  698.60000    0   60  702.20000  698.60000  0.51%     -    1s
-     0     0  698.60000    0   58  702.20000  698.60000  0.51%     -    1s
-H    0     0                     701.4000000  698.60000  0.40%     -    1s
-     0     0  698.60000    0   41  701.40000  698.60000  0.40%     -    1s
-     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
-     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
-     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
-     0     0  699.30105    0   65  701.40000  699.30105  0.30%     -    1s
-     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
-     0     0  699.30105    0   63  701.40000  699.30105  0.30%     -    1s
-     0     0  699.30105    0   64  701.40000  699.30105  0.30%     -    1s
-     0     0  699.30105    0   64  701.40000  699.30105  0.30%     -    1s
-     0     0  699.30105    0   64  701.40000  699.30105  0.30%     -    1s
-     0     0  699.30105    0   64  701.40000  699.30105  0.30%     -    1s
-     0     0  700.35000    0   55  701.40000  700.35000  0.15%     -    1s
-     0     0     cutoff    0       701.40000  701.40000  0.00%     -    1s
+     0     0  633.92222    0  181          -  633.92222      -     -    0s
+     0     0  679.26000    0  136          -  679.26000      -     -    0s
+     0     0  679.30000    0   19          -  679.30000      -     -    0s
+H    0     0                    1510.9000000  679.30000  55.0%     -    0s
+H    0     0                    1293.0500000  679.30000  47.5%     -    0s
+H    0     0                     769.3000000  679.30000  11.7%     -    0s
+     0     0  692.50000    0  191  769.30000  692.50000  10.0%     -    0s
+H    0     0                     724.3000000  692.55000  4.38%     -    0s
+H    0     0                     712.8500000  692.55000  2.85%     -    0s
+H    0     0                     704.3000000  692.55000  1.67%     -    0s
+H    0     0                     703.6000000  692.55000  1.57%     -    0s
+     0     0  700.37500    0   58  703.60000  700.37500  0.46%     -    0s
+H    0     0                     702.2000000  700.37500  0.26%     -    0s
+*    0     0               0     701.4000000  701.40000  0.00%     -    0s
 
-Explored 1 nodes (7898 simplex iterations) in 1.72 seconds (1.52 work units)
+Explored 1 nodes (4398 simplex iterations) in 0.76 seconds (0.55 work units)
 Thread count was 16 (of 16 available processors)
 
-Solution count 10: 701.4 701.4 702.2 ... 1355.45
+Solution count 10: 701.4 702.2 703.6 ... 1293.05
 
 Optimal solution found (tolerance 1.00e-04)
 Best objective 7.014000000000e+02, best bound 7.014000000000e+02, gap 0.0000%
 
-User-callback calls 428, time in user-callback 0.00 sec
+User-callback calls 262, time in user-callback 0.00 sec
 Instance = base
 
 ==============================
@@ -267,9 +237,9 @@ Initial time limit (s): 3600.0
 Extend if gap above: 0.1
 Target MIP gap: 0.0001
 Termination: OPTIMAL
-Number of decision variables: 21382
-Number of constraints: 12999
-CPU time (s): 1.7210001945495605
+Number of decision variables: 21062
+Number of constraints: 6271
+CPU time (s): 0.7569999694824219
 Relative gap: 0.0
 Feasible solution found: yes
 Objective: 701.4
@@ -278,9 +248,9 @@ Objective: 701.4
 Customer access time (Σ λ τ X):                386.4
 EV routing + charging time (Σ t_arc W):        280.0   | weighted (θ1*): 280.0
 MCT routing time (Σ t_truck0 Z):               10.0   | weighted (θ2*): 10.0
-EV waiting time for MCT (Σ R):                 5.0   | weighted (θ3*): 5.0
-Fixed waiting term (Σ fixed wait):             20.0   | weighted (θ4*): 20.0
-Customer access weighted (theta0 * term):      386.4
+EV waiting time for MCT (Σ WaitEV):            5.0   | weighted (θ3*): 5.0
+Fixed-station expected waiting term:           20.0   | weighted (θ4*): 20.0
+Customer access weighted (θ0 * term):          386.4
 --------------------------------
 Sum of weighted components:                    701.4
 Objective from solver:                         701.4
@@ -288,8 +258,10 @@ Objective from solver:                         701.4
 ==============================
 INTERPRETATION NOTE
 ==============================
-EV-index m is a service-position index (not a physical EV).
-Y[j,h,m]=1 means EV-index m is activated at node–charge state NC(j,h).
+Index m in Y[j,h,m] is a service-position index and does not identify a physical EV.
+Index v in F[v,...], U[v,...], and WaitEV[v,...] identifies an individual EV.
+For MCT charging, ev_arr is the direct travel time from the EV's initial zone to the selected MCT zone.
+The EV wait column contains either the modeled MCT waiting time or the expected waiting time at a fixed station.
 
 Truck movements:
   Truck k=1 starts at zone 2 and is placed at zone 2 (travel time t_truck = 0.0).
@@ -309,28 +281,41 @@ Initial EV positions (from y[j,h]):
  NC(j=9,h=2)        |         1.000
 ------------------------------------------------
 
-EV-by-EV reconstructed movement and charging (from W and charging assignment vars):
-NOTE: W is aggregate flow, so decomposition is not unique.
-----------------------------------------------------------------------------------------------------------------------------
-  EV  | start state         | final state         | EV wait | charging events (zone, state change, truck, EV arr, truck arr, wait)
-----------------------------------------------------------------------------------------------------------------------------
-    1 | NC(j=1,h=2)         | NC(j=4,h=3)         |     0.0 | j=1 NC(1,2)->NC(1,3) by FIXED station (exp_wait=10.0)
-    2 | NC(j=2,h=1)         | NC(j=3,h=4)         |     0.0 | j=2 NC(2,1)->NC(2,4) by k=1 (ev_arr=0.0, truck_arr=0.0, wait=0.0)
-    3 | NC(j=3,h=1)         | NC(j=2,h=4)         |     0.0 | j=2 NC(2,1)->NC(2,4) by k=1 (ev_arr=5.0, truck_arr=0.0, wait=0.0)
-    4 | NC(j=4,h=1)         | NC(j=9,h=4)         |     5.0 | j=5 NC(5,1)->NC(5,4) by k=2 (ev_arr=5.0, truck_arr=10.0, wait=5.0)
-    5 | NC(j=6,h=2)         | NC(j=6,h=2)         |     0.0 | no charging
-    6 | NC(j=7,h=1)         | NC(j=5,h=4)         |     0.0 | j=5 NC(5,1)->NC(5,4) by k=2 (ev_arr=10.0, truck_arr=10.0, wait=0.0)
-    7 | NC(j=8,h=3)         | NC(j=7,h=3)         |     0.0 | no charging
-    8 | NC(j=9,h=2)         | NC(j=10,h=3)        |     0.0 | j=10 NC(10,2)->NC(10,3) by FIXED station (exp_wait=10.0)
-----------------------------------------------------------------------------------------------------------------------------
-Total EV waiting time (sum over EVs/events): 5.0
-Model waiting term (sum R):                  5.0
+EV-by-EV movement and charging (directly from F, U, and WaitEV):
+NOTE: For MCT charging, ev_arr uses direct travel from the EV's initial zone.
+NOTE: EV wait includes MCT waiting or fixed-station expected waiting, depending on the charging facility.
+NOTE: path time is the elapsed travel + charging time implied by the selected F-path.
+------------------------------------------------------------------------------------------------------------------------------------------------
+  EV  | start state         | final state         | path time | EV wait | charging events
+------------------------------------------------------------------------------------------------------------------------------------------------
+    1 | NC(j=1,h=2)         | NC(j=4,h=3)         |      30.0 |    10.0 | j=1 NC(1,2)->NC(1,3) by FIXED station (exp_wait=10.0)
+    2 | NC(j=2,h=1)         | NC(j=3,h=4)         |      50.0 |     0.0 | j=2 NC(2,1)->NC(2,4) by k=1 (ev_arr=0.0, truck_arr=0.0, wait=0.0)
+    3 | NC(j=3,h=1)         | NC(j=2,h=4)         |      50.0 |     0.0 | j=2 NC(2,1)->NC(2,4) by k=1 (ev_arr=5.0, truck_arr=0.0, wait=0.0)
+    4 | NC(j=4,h=1)         | NC(j=5,h=4)         |      50.0 |     5.0 | j=5 NC(5,1)->NC(5,4) by k=2 (ev_arr=5.0, truck_arr=10.0, wait=5.0)
+    5 | NC(j=6,h=2)         | NC(j=6,h=2)         |       0.0 |     0.0 | no charging
+    6 | NC(j=7,h=1)         | NC(j=9,h=4)         |      75.0 |     0.0 | j=5 NC(5,1)->NC(5,4) by k=2 (ev_arr=10.0, truck_arr=10.0, wait=0.0)
+    7 | NC(j=8,h=3)         | NC(j=7,h=3)         |       5.0 |     0.0 | no charging
+    8 | NC(j=9,h=2)         | NC(j=10,h=3)        |      20.0 |    10.0 | j=10 NC(10,2)->NC(10,3) by FIXED station (exp_wait=10.0)
+------------------------------------------------------------------------------------------------------------------------------------------------
+EV waiting at MCTs (EV-level):                 5.0
+Model MCT waiting term (Σ WaitEV):             5.0
+EV expected waiting at fixed stations:         20.0
+Model fixed-station waiting term:               20.0
+Total EV waiting time (MCT + fixed):            25.0
+MCT waiting-time consistency check passed.
+Fixed-station waiting-time consistency check passed.
 
-Charging events (directly from Q[j,g,h,k]):
+EV final-position consistency check:
+Consistency check passed: every EV has exactly one EndNode.
+
+MCT charging events (directly from Q[j,g,h,k]):
 --------------------------------------------------------------------------------------------------
   j   | Truck k   start->j    t_truck | charge g->h | Q[j,g,h,k]
 --------------------------------------------------------------------------------------------------
     2 |       1     2->2          0.0 |     1->4     |      2.000
     5 |       2     3->5         10.0 |     1->4     |      2.000
 --------------------------------------------------------------------------------------------------
-Consistency check passed: every positive charging flow Q occurs where Z[j,k]=1.
+Consistency check passed: every positive MCT charging flow Q occurs where Z[j,k]=1.
+Consistency check passed: Σ_v U[v,j,g,h,k] = Q[j,g,h,k].
+Consistency check passed: Σ_v F[v,a] = W[a] for every graph arc.
+
